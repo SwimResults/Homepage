@@ -54,6 +54,7 @@ jobs:
         }
         for path in / /en/ /meetings /features /srm /contact /privacy-policy /sitemap.xml; do check "$path" 200; done
         check /no-such-page 404
+        check /php/config/seed-quizzes.php 404
         curl -sI -H 'Accept: image/webp' localhost:8080/images/bg.jpg | grep -i '^content-type: image/webp'
 
     # Extract metadata (tags, labels) for Docker
