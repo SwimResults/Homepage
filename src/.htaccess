@@ -6,6 +6,9 @@ RewriteEngine on
 
 RewriteRule ^(api)($|/) - [L]
 
+# Parts of the pages and scripts for the command line, not meant to be opened directly
+RewriteRule ^php/ - [R=404,L]
+
 # Send the smaller WebP copy of an image (made by make-webp.sh) if there is one and the browser supports it
 RewriteCond %{HTTP_ACCEPT} image/webp
 RewriteCond %{REQUEST_FILENAME}.webp -f
