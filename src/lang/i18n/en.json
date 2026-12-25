@@ -16,6 +16,11 @@
     },
     "EXAMPLE": "This is an example!",
     "CONTENT": {
+        "NOT_FOUND": {
+            "TITLE": "Page not found",
+            "TEXT": "This page doesn't exist, or it no longer exists.",
+            "HOME_LINK_TEXT": "To the start page"
+        },
         "CONTACT": {
             "INTRO_TEXT": "To get in touch with the SwimResults developers use one of the following channels:",
             "MAIL": "Email",

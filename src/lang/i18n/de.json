@@ -16,6 +16,11 @@
     },
     "EXAMPLE": "Das ist ein Beispiel!",
     "CONTENT": {
+        "NOT_FOUND": {
+            "TITLE": "Seite nicht gefunden",
+            "TEXT": "Diese Seite gibt es nicht oder nicht mehr.",
+            "HOME_LINK_TEXT": "Zur Startseite"
+        },
         "CONTACT": {
             "INTRO_TEXT": "Unter folgenden Kanälen kann Kontakt mit den Entwicklern von SwimResults aufgenommen werden:",
             "MAIL": "E-Mail",

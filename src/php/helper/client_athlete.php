@@ -10,11 +10,10 @@
             self::$API_URL = getenv("SR_ATHLETE_URL");
         }
 
-        public static function getAthleteCount(): int {
-            if (!self::$API_URL) return 699;
-            $data = Api::get(self::$API_URL, "/athlete/amount");
-            if ($data) return $data;
-            return 699;
+        /** NULL if it is not known */
+        public static function getAthleteCount(): ?int {
+            if (!self::$API_URL) return NULL;
+            return Api::get(self::$API_URL, "/athlete/amount") ?: NULL;
         }
 
 

@@ -67,7 +67,7 @@
 
     function printArticleForBlogList($post): void {
         echo('<div class="post-list-tile container">');
-            echo('<img class="post-image" src="'.getImgSrc($post).'" alt="post '.$post["title"].'">');
+            echo('<img loading="lazy" class="post-image" src="'.getImgSrc($post).'" alt="post '.$post["title"].'">');
             $author = BlogHelper::getAuthorInfo($post["author"]);
             if ($author) {
                 echo('<h3 class="post-author">' . $author["displayName"] . '</h3>');

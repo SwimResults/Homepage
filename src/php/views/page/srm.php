@@ -24,14 +24,14 @@ $srmReleases = "https://github.com/SwimResults/ManagerApplication/releases/lates
             <p><?php T::e("CONTENT.SRM.LIVE_TIMING_INFO_TEXT"); ?></p>
         </div>
         <div class="section-right">
-            <img src="images/srm/srm_omega_ares.png" alt="OMEGA Ares">
+            <img loading="lazy" src="images/srm/srm_omega_ares.png" alt="OMEGA Ares">
         </div>
     </div>
 </div>
 <div class="section">
     <div class="section-split">
         <div class="section-left">
-            <img class="srm-shot" src="images/srm/srm_manual.png" alt="SRM Manuelle Zeitnahme">
+            <img loading="lazy" class="srm-shot" src="images/srm/srm_manual.png" alt="SRM Manuelle Zeitnahme">
         </div>
         <div class="section-right">
             <h1><?php T::e("CONTENT.SRM.MANUAL_TITLE"); ?></h1>
@@ -46,14 +46,14 @@ $srmReleases = "https://github.com/SwimResults/ManagerApplication/releases/lates
             <p><?php T::e("CONTENT.SRM.DISPLAY_INFO_TEXT"); ?></p>
         </div>
         <div class="section-right">
-            <img class="srm-shot" src="images/srm/srm_display.png" alt="SRM Anzeige">
+            <img loading="lazy" class="srm-shot" src="images/srm/srm_display.png" alt="SRM Anzeige">
         </div>
     </div>
 </div>
 <div class="section">
     <div class="section-split">
         <div class="section-left">
-            <img class="srm-shot" src="images/srm/srm_lineup.png" alt="SRM Startlisten-Regel">
+            <img loading="lazy" class="srm-shot" src="images/srm/srm_lineup.png" alt="SRM Startlisten-Regel">
         </div>
         <div class="section-right">
             <h1><?php T::e("CONTENT.SRM.LINEUP_TITLE"); ?></h1>
@@ -68,14 +68,14 @@ $srmReleases = "https://github.com/SwimResults/ManagerApplication/releases/lates
             <p><?php T::e("CONTENT.SRM.SCHEDULE_INFO_TEXT"); ?></p>
         </div>
         <div class="section-right">
-            <img class="srm-shot" src="images/srm/srm_schedule.png" alt="SRM Zeitplan">
+            <img loading="lazy" class="srm-shot" src="images/srm/srm_schedule.png" alt="SRM Zeitplan">
         </div>
     </div>
 </div>
 <div class="section">
     <div class="section-split">
         <div class="section-left">
-            <img class="srm-shot" src="images/srm/srm_import.png" alt="SRM Datenimport">
+            <img loading="lazy" class="srm-shot" src="images/srm/srm_import.png" alt="SRM Datenimport">
         </div>
         <div class="section-right">
             <h1><?php T::e("CONTENT.SRM.IMPORT_TITLE"); ?></h1>
@@ -90,7 +90,7 @@ $srmReleases = "https://github.com/SwimResults/ManagerApplication/releases/lates
             <p><?php T::e("CONTENT.SRM.MEETING_INFO_TEXT"); ?></p>
         </div>
         <div class="section-right">
-            <img class="srm-shot" src="images/srm/srm_create.png" alt="SRM Veranstaltung anlegen">
+            <img loading="lazy" class="srm-shot" src="images/srm/srm_create.png" alt="SRM Veranstaltung anlegen">
         </div>
     </div>
 </div>
