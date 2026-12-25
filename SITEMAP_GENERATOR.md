@@ -90,9 +90,6 @@ To regenerate the sitemap without rebuilding the Docker image:
 ```bash
 # Access the container
 docker exec -it container_name php /generate-sitemap.php
-
-# Or trigger via API endpoint
-curl https://swimresults.de/api/sitemap
 ```
 
 ## Configuration

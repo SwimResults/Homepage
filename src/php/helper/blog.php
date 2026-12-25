@@ -1,8 +1,8 @@
 <?php
 
-    class BlogHelper {
+    require_once("php/helper/api.php");
 
-        public static array $cache = array();
+    class BlogHelper {
 
         public static function getBlogPosts() {
 
@@ -66,26 +66,13 @@
 
         public static function getAuthorInfo($mail) {
             $hash = md5(strtolower(trim($mail)));
-            if (array_key_exists($hash, self::$cache)) {
-                return self::$cache[$hash];
-            }
 
-            $ch = curl_init();
-
-            curl_setopt($ch, CURLOPT_URL, "https://de.gravatar.com/$hash.json");
-
-            curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
-            curl_setopt($ch,CURLOPT_USERAGENT,'Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.13) Gecko/20080311 Firefox/2.0.0.13');
-
-            $json = curl_exec($ch);
-
-
-
-            $data =  json_decode($json, TRUE);
+            $data = Api::get("https://de.gravatar.com", "/$hash.json", 86400, [
+                CURLOPT_USERAGENT => 'Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.13) Gecko/20080311 Firefox/2.0.0.13',
+                CURLOPT_TIMEOUT => 2,
+            ]);
             if (!isset($data["entry"])) return NULL;
             if (count($data["entry"]) <= 0) return NULL;
-            $author = $data["entry"][0];
-            self::$cache[$hash] = $author;
-            return $author;
+            return $data["entry"][0];
         }
     }

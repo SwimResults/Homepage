@@ -6,6 +6,18 @@ RewriteEngine on
 
 RewriteRule ^(api)($|/) - [L]
 
+# Send the smaller WebP copy of an image (made by make-webp.sh) if there is one and the browser supports it
+RewriteCond %{HTTP_ACCEPT} image/webp
+RewriteCond %{REQUEST_FILENAME}.webp -f
+RewriteRule ^images/.+\.(png|jpe?g)$ %{REQUEST_URI}.webp [NC,L,T=image/webp]
+
+<IfModule mod_headers.c>
+    # the same address has two versions: caches must keep them apart
+    <FilesMatch "(?i)\.(png|jpe?g|webp)$">
+        Header merge Vary Accept
+    </FilesMatch>
+</IfModule>
+
 # Extract language from URL and pass it as query parameter
 # /en/path -> index.php?path=path&lang=en
 RewriteCond %{REQUEST_FILENAME} !-f

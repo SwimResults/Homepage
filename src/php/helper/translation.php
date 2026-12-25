@@ -60,6 +60,8 @@
     function buildLink($path, $lang = null) {
         // Remove any leading slashes
         $path = ltrim($path, '/');
+        // The path can come from the address: encode everything that has a meaning in HTML
+        $path = str_replace("%2F", "/", rawurlencode($path));
         
         if ($lang === null) {
             // No explicit language - use session and apply appropriate prefix

@@ -52,11 +52,24 @@
     // Empty path (e.g. /en/ or /de/ rewritten to ?path=) is the main page
     if ($path === "") $path = "main";
 
-    if (!array_key_exists($path, $pages)) {
-        // Redirect to the language-specific home page to avoid bouncing
-        // between / and /en/ (which caused ERR_TOO_MANY_REDIRECTS)
-        header("Location: " . buildLink(''), true, 302);
+    // /en and /de without a slash at the end
+    if ($path === "en" || $path === "de") {
+        header("Location: /" . $path . "/", true, 302);
         exit;
+    }
+
+    // Find the article before anything is sent, because an unknown one is answered with status 404
+    $post = NULL;
+    if ($path === "article") {
+        $article_path = str_contains($full_path, "/") ? substr($full_path, strpos($full_path, "/") + 1) : "";
+        // "9-ios-app" -> 9
+        $post = $article_path ? BlogHelper::getBlogPostById(explode("-", $article_path)[0]) : BlogHelper::getRandomBlogPost();
+        if (!$post) http_response_code(404);
+    }
+
+    if (!array_key_exists($path, $pages) || $path === "not-found") {
+        http_response_code(404);
+        $path = "not-found";
     }
 
     $page = $pages[$path];
@@ -92,7 +105,9 @@
     <?php
         require("php/head.php");
 
-        if ($path == "article") {
+        if (http_response_code() === 404) echo('<meta name="robots" content="noindex">');
+
+        if ($path == "article" && $post) {
             require("php/article_head.php");
         }
 
