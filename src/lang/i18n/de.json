@@ -16,6 +16,11 @@
     },
     "EXAMPLE": "Das ist ein Beispiel!",
     "CONTENT": {
+        "NOT_FOUND": {
+            "TITLE": "Seite nicht gefunden",
+            "TEXT": "Diese Seite gibt es nicht oder nicht mehr.",
+            "HOME_LINK_TEXT": "Zur Startseite"
+        },
         "CONTACT": {
             "INTRO_TEXT": "Unter folgenden Kanälen kann Kontakt mit den Entwicklern von SwimResults aufgenommen werden:",
             "MAIL": "E-Mail",
@@ -95,25 +100,22 @@
             }
         },
         "SRM": {
-            "INTRO_TITLE": "SwimResults Manager",
-            "INTRO_INFO_TEXT": "Der SwimResults Manager (SRM) ist das Programm für den Rechner im Kampfgericht. Damit bringen Veranstalter und Ergebnisdienste Zeiten, Startlisten und Protokolle zu SwimResults, während der Wettkampf läuft, und steuern nebenbei die Anzeige in der Halle.",
+            "INTRO_INFO_TEXT": "Das Programm für den Rechner am Beckenrand. Es bringt eure Zeiten, Startlisten und Protokolle noch während des Wettkampfs in die App und auf die Anzeige in der Halle.",
             "DOWNLOAD_WINDOWS": "Download für Windows",
             "DOWNLOAD_MAC": "Download für macOS",
-            "DOWNLOAD_INFO_TEXT": "Für die meisten Funktionen brauchst du ein SwimResults-Konto mit Zugriff auf deine Veranstaltung. Melde dich dafür einfach bei uns.",
-            "LIVE_TIMING_TITLE": "Livetiming mit OMEGA und ALGE",
-            "LIVE_TIMING_INFO_TEXT": "OMEGA Ares und Quantum werden über den Data-Handling-Anschluss seriell angeschlossen, ALGE-Anlagen schicken ihre Daten per UDP ins Netzwerk. Der SRM liest Start, Zwischenzeiten und Anschläge mit und schickt sie sofort weiter zu SwimResults.",
-            "MANUAL_TITLE": "Manuelle Zeitnahme",
-            "MANUAL_INFO_TEXT": "Keine Zeitmessanlage vor Ort? Dann startest du den Lauf im SRM von Hand und stoppst die Zeiten je Bahn oder tippst sie ein. Läufe und Schwimmer kommen direkt aus SwimResults. Bei Bedarf gibt der SRM alles zusätzlich im OMEGA-Format über eine serielle Schnittstelle aus.",
-            "DISPLAY_TITLE": "Anzeige für Beamer und LED-Wand",
-            "DISPLAY_INFO_TEXT": "Laufender Lauf, Ergebnis mit Platz und Punkten, nächster Lauf oder Pause: Der SRM bringt es auf Beamer, Fernseher oder LED-Wand, auch auf mehrere Bildschirme gleichzeitig. Die Anzeige wechselt von selbst mit dem Wettkampf, per Taste kannst du jederzeit eingreifen. Spalten, Farben und Schriften stellst du im Profil ein.",
-            "LINEUP_TITLE": "Vor- und Ausscheidungsläufe",
-            "LINEUP_INFO_TEXT": "Für Formate wie ein Punkte-Battle legst du eine Regel an, zum Beispiel: die besten acht nach Punkten aus früheren Wettkämpfen, danach fallen pro Lauf die letzten zwei raus. Der SRM schlägt die Startliste mit Bahnen und Lagen vor, bei Gleichstand entscheidest du. Übernommen wird erst, wenn du bestätigst.",
-            "SCHEDULE_TITLE": "Zeitplan und Ereignisse",
-            "SCHEDULE_INFO_TEXT": "Neben den Wettkämpfen gehören auch Einschwimmen, Kampfrichter- und Mannschaftsleitersitzung in den Zeitplan. Geplante und tatsächliche Zeiten stehen direkt nebeneinander, und wenn sich etwas verschiebt, sehen Schwimmer und Zuschauer das gleich in der App.",
-            "IMPORT_TITLE": "Meldeergebnisse und Protokolle",
-            "IMPORT_INFO_TEXT": "Meldeergebnisse und Protokolle lädst du als DSV-, Lenex-, PDF- oder Textdatei hoch, wenn nötig nur für einzelne Wettkämpfe. Beim automatischen Import behält der SRM eine Datei im Blick und lädt sie bei jeder Änderung neu hoch. So landen neue Protokolle und korrigierte Zeiten ohne weiteres Zutun bei SwimResults.",
-            "MEETING_TITLE": "Veranstaltungen selbst anlegen",
-            "MEETING_INFO_TEXT": "Deine Veranstaltung legst du direkt im SRM an, neu oder als nächste Ausgabe vom Vorjahr. Wir schauen kurz drüber, danach ist sie in der App und auf der Website zu sehen. Anzeige-Profile und Startlisten-Regeln speichert der SRM bei der Veranstaltung, damit jeder Rechner am Beckenrand mit denselben Einstellungen arbeitet."
+            "DOWNLOAD_INFO_TEXT": "Zum Arbeiten brauchst du ein SwimResults-Konto mit Zugriff auf deine Veranstaltung. Schreib uns einfach.",
+            "LIVE_TIMING_TITLE": "Zeiten von OMEGA und ALGE",
+            "LIVE_TIMING_INFO_TEXT": "Der Rechner hängt per serieller Schnittstelle an der OMEGA Ares oder Quantum oder im selben Netzwerk wie die ALGE. Schlägt jemand an, steht die Zeit kurz darauf in der App. Fällt das Internet aus, werden die Zeiten nachgereicht.",
+            "MANUAL_TITLE": "Es geht auch ohne Anlage",
+            "MANUAL_INFO_TEXT": "Lauf auswählen, starten, je Bahn stoppen oder die Zeit eintippen. Wer schwimmt, steht schon da.",
+            "DISPLAY_TITLE": "Anzeige für die Halle",
+            "DISPLAY_INFO_TEXT": "Beamer, Fernseher oder LED-Wand anschließen, fertig. Die Anzeige wechselt von allein zwischen laufendem Rennen, Ergebnis und nächstem Lauf. Pause, Logo oder eine Nachricht schaltest du von Hand ein.",
+            "LINEUP_TITLE": "Wer fliegt raus?",
+            "LINEUP_INFO_TEXT": "Die besten acht treten an, nach jedem Lauf fliegen zwei raus: Solche Regeln legst du einmal fest. Zwischen den Läufen schlägt der SRM die nächste Startliste vor, du schaust drüber und bestätigst.",
+            "IMPORT_TITLE": "Meldeergebnis und Protokoll",
+            "IMPORT_INFO_TEXT": "DSV, Lenex oder PDF: einfach die Datei aus eurem Auswerteprogramm nehmen. Vor dem Import siehst du, was sich ändert, und wählst aus, was übernommen wird. Auf Wunsch lädt der SRM neue Protokolle auch von selbst hoch.",
+            "MEETING_TITLE": "Veranstaltung und Zeitplan",
+            "MEETING_INFO_TEXT": "Euren Wettkampf legst du selbst an, am schnellsten mit dem vom letzten Jahr als Vorlage. Wir geben ihn dann frei. Kommt am Wettkampftag der Zeitplan ins Rutschen, sehen das alle gleich in der App."
         }
     },
     "COMMON": {

@@ -10,11 +10,10 @@
             self::$API_URL = getenv("SR_START_URL");
         }
 
-        public static function getStartCount(): int {
-            if (!self::$API_URL) return 869;
-            $data = Api::get(self::$API_URL, "/start/amount");
-            if ($data) return $data;
-            return 869;
+        /** NULL if it is not known */
+        public static function getStartCount(): ?int {
+            if (!self::$API_URL) return NULL;
+            return Api::get(self::$API_URL, "/start/amount") ?: NULL;
         }
 
 

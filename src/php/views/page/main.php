@@ -34,7 +34,7 @@
     ?>
 
     <br>
-    <img src="images/sr_laptop_1.png" class="selection-img img-crop img-crop-right" alt="SwimResults Screenshot Laptop">
+    <img loading="lazy" src="images/sr_laptop_1.png" class="selection-img img-crop img-crop-right" alt="SwimResults Screenshot Laptop">
 </div>
 
 <div class="parallax parallax-1"></div>
@@ -56,7 +56,7 @@
 <div class="section section-2">
     <div class="section-split">
         <div class="section-left">
-            <img src="images/drawings/features.png" alt="SwimResults Features">
+            <img loading="lazy" src="images/drawings/features.png" alt="SwimResults Features">
         </div>
         <div class="section-right">
             <h1><?php T::e("CONTENT.MAIN.INFOS.FEATURES_TITLE"); ?></h1>
@@ -73,7 +73,7 @@
             <a class="section-link-big" href="<?php echo buildLink('blog'); ?>"><?php T::e("CONTENT.MAIN.INFOS.BLOG_LINK_TEXT"); ?></a>
         </div>
         <div class="section-right">
-            <img src="images/drawings/blog.png" alt="SwimResults Blog">
+            <img loading="lazy" src="images/drawings/blog.png" alt="SwimResults Blog">
         </div>
     </div>
 </div>
@@ -83,7 +83,7 @@
 <div class="section">
     <div class="section-split">
         <div class="section-left">
-            <img src="images/drawings/organizer.png" alt="SwimResults Organizer">
+            <img loading="lazy" src="images/drawings/organizer.png" alt="SwimResults Organizer">
         </div>
         <div class="section-right">
             <h1><?php T::e("CONTENT.MAIN.INFOS.ORGANIZER_TITLE"); ?></h1>
@@ -92,24 +92,28 @@
         </div>
     </div>
 </div>
+<?php
+    // only the numbers that are known
+    $values = array_filter([
+        "MEETINGS_DESCRIPTION" => MeetingClient::getMeetingCount(),
+        "ATHLETES_DESCRIPTION" => AthleteClient::getAthleteCount(),
+        "STARTS_DESCRIPTION" => StartClient::getStartCount(),
+    ]);
+?>
+<?php if ($values): ?>
 <div class="section section-2">
     <br><br>
     <div class="section-cols">
+        <?php foreach ($values as $description => $value): ?>
         <div class="section-col value-info">
-            <span class="value"><?php echo(MeetingClient::getMeetingCount()); ?></span>
-            <span class="description"><?php T::e("CONTENT.MAIN.VALUES.MEETINGS_DESCRIPTION"); ?></span>
+            <span class="value"><?php echo($value); ?></span>
+            <span class="description"><?php T::e("CONTENT.MAIN.VALUES.".$description); ?></span>
         </div>
-        <div class="section-col value-info">
-            <span class="value"><?php echo(AthleteClient::getAthleteCount()); ?></span>
-            <span class="description"><?php T::e("CONTENT.MAIN.VALUES.ATHLETES_DESCRIPTION"); ?></span>
-        </div>
-        <div class="section-col value-info">
-            <span class="value"><?php echo(StartClient::getStartCount()); ?></span>
-            <span class="description"><?php T::e("CONTENT.MAIN.VALUES.STARTS_DESCRIPTION"); ?></span>
-        </div>
+        <?php endforeach; ?>
     </div>
     <br><br>
 </div>
+<?php endif; ?>
 <div class="section">
     <div class="section-split section-split-switch">
         <div class="section-left">
@@ -118,7 +122,7 @@
             <a class="section-link-big" href="<?php echo buildLink('article/4-informationen-für-ergebnisdienste'); ?>"><?php T::e("CONTENT.MAIN.INFOS.SERVICE_LINK_TEXT"); ?></a>
         </div>
         <div class="section-right">
-            <img src="images/drawings/service.png" alt="SwimResults Ergebnisdienst">
+            <img loading="lazy" src="images/drawings/service.png" alt="SwimResults Ergebnisdienst">
         </div>
     </div>
 </div>
@@ -126,36 +130,36 @@
 <div class="parallax parallax-3"></div>
 
 <div class="section">
-    <img src="images/sr_phone_1.png" class="selection-img" alt="SwimResults Screenshot Phone">
+    <img loading="lazy" src="images/sr_phone_1.png" class="selection-img" alt="SwimResults Screenshot Phone">
     <h1>Links</h1>
     <div class="link-buttons">
         <a href="https://app.swimresults.de/" class="link-button">
-            <img src="images/sr.png" alt="SwimResults - App" class="link-button-icon">
+            <img loading="lazy" src="images/sr.png" alt="SwimResults - App" class="link-button-icon">
         </a>
         <a href="https://github.com/SwimResults" class="link-button">
-            <img src="images/github.png" alt="GitHub" class="link-button-icon">
+            <img loading="lazy" src="images/github.png" alt="GitHub" class="link-button-icon">
         </a>
         <a href="https://wa.me/4981618063784" class="link-button">
-            <img src="images/whatsapp.svg" alt="WhatsApp" class="link-button-icon">
+            <img loading="lazy" src="images/whatsapp.svg" alt="WhatsApp" class="link-button-icon">
         </a>
         <a href="mailto:kontakt@swimresults.de" class="link-button">
-            <img src="images/mail.png" alt="Mail" class="link-button-icon">
+            <img loading="lazy" src="images/mail.png" alt="Mail" class="link-button-icon">
         </a>
     </div>
     <br>
     <h1>Social Media</h1>
     <div class="link-buttons">
         <a href="https://instagram.com/swimresults" class="link-button">
-            <img src="images/instagram.png" alt="Instagram" class="link-button-icon">
+            <img loading="lazy" src="images/instagram.png" alt="Instagram" class="link-button-icon">
         </a>
         <a href="https://twitter.com/SwimResultsDE" class="link-button">
-            <img src="images/twitter.jpg" alt="Twitter / X" class="link-button-icon">
+            <img loading="lazy" src="images/twitter.jpg" alt="Twitter / X" class="link-button-icon">
         </a>
         <a href="https://www.youtube.com/channel/UC_QYT7i0fMkxjU5aquqSExQ" class="link-button">
-            <img src="images/youtube.png" alt="YouTube" class="link-button-icon">
+            <img loading="lazy" src="images/youtube.png" alt="YouTube" class="link-button-icon">
         </a>
-        <a href="https://www.linkedin.com/swimresults" class="link-button">
-            <img src="images/linkedin.png" alt="LinkedIn" class="link-button-icon">
+        <a href="https://www.linkedin.com/company/swimresults" class="link-button">
+            <img loading="lazy" src="images/linkedin.png" alt="LinkedIn" class="link-button-icon">
         </a>
     </div>
 </div>

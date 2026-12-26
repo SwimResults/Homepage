@@ -101,5 +101,11 @@
     "type": "page",
     "permission": 0,
     "nav": false
+  },
+  "not-found": {
+    "type": "page",
+    "title": "CONTENT.NOT_FOUND.TITLE",
+    "permission": 0,
+    "nav": false
   }
 }

@@ -214,6 +214,9 @@ if ($quizId) {
                     <li>Contact us for technical guidance on your specific setup</li>
                 </ul>
             "
+        ]
+    ];
+
     foreach ($results as $result) {
         QuizHelper::createOrUpdateResult(
             $quizId,

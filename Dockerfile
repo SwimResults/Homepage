@@ -22,6 +22,6 @@ RUN chmod +x /docker-entrypoint.sh
 # Generate initial sitemap with static pages only during build
 RUN php /generate-sitemap.php --static-only
 
-RUN a2enmod rewrite
+RUN a2enmod rewrite headers
 
 ENTRYPOINT ["/docker-entrypoint.sh"]

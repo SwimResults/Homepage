@@ -11,6 +11,9 @@
     // Remove trailing slash for clean URLs
     $current_path = rtrim($current_path, '/');
     
+    // The path comes from the address: encode everything that has a meaning in HTML
+    $current_path = str_replace("%2F", "/", rawurlencode($current_path));
+
     // Canonical URL (always includes the language prefix if English, no prefix for German)
     if ($lang === 'en') {
         $canonical_url = $base_url . '/en/' . $current_path;
